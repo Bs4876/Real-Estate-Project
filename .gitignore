@@ -1,0 +1,13 @@
+# IDE
+.vs/
+
+# Node
+node_modules/
+
+# .NET
+bin/
+obj/
+
+# Secrets
+.env
+appsettings.*.local.json
